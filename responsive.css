@@ -1,0 +1,28 @@
+/* responsive.css - mobile / tablet tweaks */
+
+@media (max-width:900px){
+  .nav{display:none}
+  .menu-btn{display:block}
+  .hero-grid{grid-template-columns:1fr;gap:20px}
+  .profile-card{justify-content:flex-start}
+  .categories{grid-template-columns:repeat(2,1fr);gap:14px}
+  .project-grid{grid-template-columns:1fr;gap:14px}
+  .about-grid{grid-template-columns:1fr}
+  .footer-inner{flex-direction:column;gap:8px;text-align:center}
+}
+
+@media (max-width:480px){
+  .brand-text .role{display:none}
+  .brand-logo{width:42px;height:42px;font-size:16px}
+  .hero-left h1{font-size:28px}
+  .btn-primary,.btn-ghost{padding:10px 12px;font-size:14px}
+  .feature-row{flex-direction:column;align-items:stretch}
+  .card img{width:48px;height:48px}
+  .profile-card img{width:84px;height:84px}
+  .wrap{width:94%}
+}
+
+/* Mobile menu open state (script toggles 'open' class on body) */
+body.menu-open .nav{
+  position:fixed;inset:64px 12px auto 12px;background:var(--card);padding:18px;border-radius:12px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px;z-index:1100
+}
